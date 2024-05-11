@@ -1,5 +1,5 @@
 ## Class Diagram
-![class_diagram](https://github.com/niichapats/PuppyPicker/assets/146909860/39df1ee4-0a55-4488-8ae9-81b803770955)
+![class_diagram](https://github.com/niichapats/PuppyPicker/assets/146909860/bf9cdcb2-fd5a-46d3-a7fe-b2f5dd25f24e)  
 
 ## Sequence Diagram
 Find Matching Breeds menu
