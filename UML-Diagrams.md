@@ -6,4 +6,5 @@ Find Matching Breeds menu
 ![sequence_diagram1](https://github.com/niichapats/PuppyPicker/assets/146909860/26fc4e37-5e25-4ba3-9927-cb2c5411e374) 
 
 Other menus
-![sequence_diagram2](https://github.com/niichapats/PuppyPicker/assets/146909860/6aa80f8e-edf4-446a-8d49-62f1fd6e6063)
+![sequence diagram_2](https://github.com/niichapats/PuppyPicker/assets/146909860/01772ace-3a3d-4d29-b5b2-5cfa27b0a311)
+
