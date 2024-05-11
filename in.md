@@ -1,0 +1,17 @@
+cd PuppyPicker
+```
+Create and activate a virtual environment (Optional)  
+For macOS/Linux:
+```
+python3 -m venv env
+. env/bin/activate
+```
+For Windows:
+```
+python -m venv env
+.\env\Scripts\activate
+```
+Install required packages in requirements.txt
+```
+pip install -r requirements.txt
+```
